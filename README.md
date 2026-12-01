@@ -1,6 +1,6 @@
 # Klein Funding Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Klein Funding discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "Buy 1 Evaluation, Get 2 Accounts".
+As of December 2026, the verified Klein Funding discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "Buy 1 Evaluation, Get 2 Accounts".
 
 > We are Klein Funding, a leading prop trading firm dedicated to empowering traders worldwide. Our mission is to provide innovative funding solutions and advanced tools, enabling traders to unlock their full potential. With a focus on transparency, professionalism, and growth, we support traders in achieving consistent success. Join Klein Funding and take your trading journey to the next level.
 >
@@ -10,7 +10,7 @@ As of November 2026, the verified Klein Funding discount code is PFD — 30% OFF
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-16
-- Trustpilot: [4.8/5 (484 reviews)](https://www.trustpilot.com/review/kleinfunding.com)
+- Trustpilot: [4.8/5 (485 reviews)](https://www.trustpilot.com/review/kleinfunding.com)
 - GitHub repository: [Klein Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/klein-funding-deals)
 - Activate: [Activate Klein Funding Discount Code](https://propfirmdiscount.com/go/kleinfunding)
 - Firm page: [Klein Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/klein-funding/)
