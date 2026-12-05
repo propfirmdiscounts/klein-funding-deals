@@ -20,7 +20,7 @@ As of December 2026, the verified Klein Funding discount code is PFD — 15% OFF
 ## Latest Klein Funding deal: Buy 1 Evaluation, Get 2 Accounts
 
 - Published: 2026-11-16
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: Free Half-Size
 - Event: Black Friday
 - Scope: All Evaluations
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Klein Funding deal?**
 
-**Buy 1 Evaluation, Get 2 Accounts** — published 2026-11-16. Offer ends: Limited time. The offer is Free Half-Size.
+**Buy 1 Evaluation, Get 2 Accounts** — published 2026-11-16. Offer ends: Ended. The offer is Free Half-Size.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **8**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-16 | Klein Funding: Buy 1 Evaluation, Get 2 Accounts | Free Half-Size | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/) |
+| 2026-11-16 | Klein Funding: Buy 1 Evaluation, Get 2 Accounts | Free Half-Size | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/) |
 | 2026-02-14 | Klein Funding: Klein Funding Valentine's Promo: 5% Off + Bonus Evaluation Account | 5% off | Ended | Valentine's Day | [View Deal](https://propfirmdiscount.com/deals/klein-funding/klein-funding-valentines-day-standard-account-promo/) |
 
 ### 2025 (6 deals)
