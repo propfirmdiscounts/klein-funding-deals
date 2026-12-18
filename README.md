@@ -2,7 +2,7 @@
 
 As of December 2026, the verified Klein Funding discount code is PFD — 15% OFF, which can be applied on the checkout page anytime. The newest is "Buy 1 Evaluation, Get 2 Accounts".
 
-> We are Klein Funding, a leading prop trading firm dedicated to empowering traders worldwide. Our mission is to provide innovative funding solutions and advanced tools, enabling traders to unlock their full potential. With a focus on transparency, professionalism, and growth, we support traders in achieving consistent success. Join Klein Funding and take your trading journey to the next level.
+> Crypto traders can use this page as their Klein Funding reference: company information, contact details and trader reviews, plus regular challenge fees by account type and size. Cleo One Step and Cleo Flex routes sit alongside Bybit One Step, Bybit Two Step and Bybit Instant Pro accounts, with profit target, drawdown, consistency, profit split and payout rules shown for each plan. Current deals and discount codes are listed on the separate Klein Funding deals page.
 >
 > — Klein Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/kleinfunding.com)
 
